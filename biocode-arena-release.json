@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "b4720bf6bc48d56e248bb696b916e64b15fb975d79ae8f0f5ffd02c7bb39fe2b",
+  "bench": "orthologs",
+  "provenance": {
+    "backend": "claude",
+    "cli_version": "2.1.337 (Claude Code)",
+    "context": "none",
+    "development_id": "20261210T001137008531_orthologs_claude_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "e74b7c93c91e982bf77069a8a0493eada0b33ab06667666a80f56df974ba16c7",
+    "mode": "agent",
+    "model": "claude-fable-5-2",
+    "prompt_sha256": "16be33bfc45e15ad7e61a20512cb072a6955ace5927b38149d56aae8bfb67ab6",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "KinFold"
+}
